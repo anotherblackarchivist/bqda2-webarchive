@@ -1,17 +1,17 @@
 {
   "site": {
-    "title": "Web Replay Gen Example"
+    "title": "Black Queer Digital Archive (BQDA)"
   },
   "archives": [
     {
-      "name": "Example",
-      "url": "https://replayweb.page/docs/assets/example.wacz",
-      "description": "ReplayWeb.Page web archive example"
+      "name": "Letterboxd Every Black Queer Film I Can Find In Chronological Order",
+      "url": "https://replayweb.page/?source=file%3A%2F%2Fletterboxd.wacz#view=pages&url=https%3A%2F%2Fletterboxd.com%2Fsamarah%2Flist%2Fevery-black-queer-film-i-can-find-in-chronological%2Fdetail%2Fpage%2F3%2F&ts=20260918153228&urlSearchType=prefix",  
+      "description": "A comprehensive list of our history in chronological order"
     },
     {
-      "name": "Twitter",
-      "url": "s3://webrecorder-builds/warcs/netpreserve-twitter.warc",
-      "description": "Netpreserve Twitter web archive example"
+      "name": "Black Zine Archive",
+      "url": "https://replayweb.page/?source=file%3A%2F%2Fbza-instagram.wacz#view=pages&url=https%3A%2F%2Fwww.instagram.com%2Fblackzinearchive%2F%3Fhl%3Den&ts=20261122173315",
+      "description": "Black Zine Archive Instagram"
     }
   ]
 }
