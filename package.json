@@ -25,7 +25,7 @@
   },
   "homepage": "https://github.com/webrecorder/web-replay-gen#readme",
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy": "^1.0.2",
     "concurrently": "^8.2.0",
     "dotenv": "^16.0.1",
     "fast-glob": "^3.2.11",
@@ -37,6 +37,7 @@
     "webpack-cli": "^5.1.4"
   },
   "dependencies": {
+    "@11ty/eleventy-server-browsersync": "^2.0.0",
     "@shoelace-style/shoelace": "^2.4.0",
     "fuse.js": "^6.6.2",
     "lit": "^2.4.0",
