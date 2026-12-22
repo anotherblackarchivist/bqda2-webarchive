@@ -37,6 +37,7 @@
     "webpack-cli": "^5.1.4"
   },
   "dependencies": {
+    "@11ty/eleventy-server-browsersync": "^2.0.0",
     "@shoelace-style/shoelace": "^2.4.0",
     "fuse.js": "^6.6.2",
     "lit": "^2.4.0",
